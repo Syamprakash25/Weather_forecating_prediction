@@ -280,6 +280,7 @@ Powered by <b>Open-Meteo API</b>
 🌈 Animated effects<br><br>
 
 Built with ❤️ using Streamlit & Folium.</br><br>
-Built by ❤️ Syed Ahamed Ali
+Built by ❤️ Syam Prakash
 </div>
 """, unsafe_allow_html=True)
+
